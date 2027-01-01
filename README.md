@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>Syed Naved M. | AI/ML Engineer</h1>
-  <p><b>M.Tech in Artificial Intelligence & Machine Learning</b></p>
+  <h1>Syed Naved M. | Infra Engineer</h1>
+  <p><b>M.Tech in AI/ML</b></p>
 </div>
 
 <div align="center">
